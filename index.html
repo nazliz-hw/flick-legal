@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Flick handles your information.">
+  <title>Privacy Policy · Flick</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header><div class="wrap">
+    <a class="brand" href="./" aria-label="Flick privacy and support">flick</a>
+    <nav aria-label="Privacy and support">
+      <a href="./" aria-current="page">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div></header>
+  <main id="main" class="wrap">
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: <time datetime="2026-12-28">28 December 2026</time></p>
+<p>Flick is an iPhone app for keeping a reading library and ranking books. This policy explains how the app, its online services and this website handle information. For privacy questions, contact Flick’s developer at <a href="mailto:flickreads@gmail.com">flickreads@gmail.com</a>.</p>
+<div class="summary">
+<p><strong>You can use Flick without an account.</strong> Your library, rankings, notes and reviews are stored on your device. Signing in does not back up your library.</p>
+<p>In versions with Following, you can sign in with Apple to follow readers. <strong>Sharing your own reading updates is off by default.</strong> Flick has no advertising or cross-app tracking.</p>
+<p>Book lookups can reveal individual books you’re interested in. Goodreads sync, emails you send and backups you export involve the services or destinations you choose.</p>
+<p><a href="#sharing">Manage sharing</a> · <a href="#delete-account">Delete your account</a></p>
+</div>
+<h2>1. Information stored in Flick</h2>
+<p>Flick stores your books, shelves, reading status, rankings and comparison answers, reading dates, notes, reviews, labels, genre preferences, reading goals and profile details on your device. A photo you choose for your profile is also stored locally. Personal reading predictions and their calibration history are processed and saved on-device.</p>
+<p>Flick keeps local recovery copies to help protect saved data. Depending on your Apple settings, app data may also be included in an iCloud or computer backup managed by Apple. Flick accounts do not sync your library across devices.</p>
+<h2 id="accounts">2. Optional accounts and Following</h2>
+<h3>Signing in and finding readers</h3>
+<p>Flick can check whether account services are available before you sign in. Choose <strong>Maybe later</strong> on the welcome screen to skip sign-in.</p>
+<p>If you sign in, Apple and our service provider Supabase process your sign-in information. This includes an Apple identifier and, when supplied, your email address or Apple’s private relay address. Flick stores your account ID, username and sharing settings with Supabase. Your device’s Keychain holds your sign-in session. Other readers cannot see your email through Flick.</p>
+<p>Your username is separate from the name, photo and bio you keep on your device. When you search for a reader, Flick sends the username text you enter to our service. Flick stores who follows whom and who has blocked whom. We use your account ID and those connections to choose which updates appear in your Following feed. You can follow people without sharing your own updates.</p>
+<h3 id="sharing">Who can see your reading updates</h3>
+<p>If you turn on <strong>Share reading updates</strong>, other signed-in readers can find your username and follow you without asking for approval. Followers can see when you mark a book as started or finished, its title and author, and a cover when available. We store each update with your account, an update ID, the action and time, and a cover link and catalogue identifier when available. Flick can retry pending updates when you’re back online.</p>
+<p>Sharing applies to new starts and finishes while you’re signed in, including actions taken by someone else using your library on this phone. Turning it on does not post your existing library. Imports and restores do not create posts. Your rankings, notes, reviews and profile photo stay out of these updates.</p>
+<p>To pause sharing, go to <strong>Profile → Settings → Sharing</strong>. Once our service receives the change, it hides your profile and updates from other readers in search and feeds. Your connections and past updates remain saved. <strong>If you turn sharing back on, earlier updates can appear again.</strong> Logging out or uninstalling Flick does not delete your account or turn off sharing.</p>
+<h3>Blocking and reporting</h3>
+<p>Blocking a reader removes follow connections in both directions and prevents you from seeing each other’s profiles and updates. Your blocked list can show the username the reader had when you blocked them.</p>
+<p>If you report a reader or update, we store your account ID, the reported account, your selected reason, any associated update ID and timing information for moderation. Other readers cannot see your report.</p>
+<h2>3. Online book lookups and covers</h2>
+<p>When you search, scan an ISBN, match an imported book, browse a catalogue or load book details, Flick can send search text, book titles, authors, ISBNs and public catalogue identifiers to its book-information service hosted on Supabase. Lookups can also happen automatically to prepare descriptions and covers for saved or imported books.</p>
+<p>The service uses public catalogue sources including Google Books, Open Library and Wikidata. The app can also contact metadata or cover-image providers directly. Those services receive the information needed for the request and ordinary network information, such as your IP address when your device connects directly. Public book-series details can also be processed by an optional OpenAI metadata-classification service if it is configured; that feature does not receive your private reading profile.</p>
+<p>Flick does not attach your private notes, reviews, rankings, profile photo, bio or full reading profile to these metadata requests. Individual book lookups can nevertheless reveal reading interests. Avoid entering private information into book-search fields.</p>
+<p>The service stores public book metadata, covers and series information so that lookups work reliably. Flick’s hosting service also retains technical request records. These can include the requested address and lookup terms, IP address, approximate city/country inferred from that address, user-agent information, request identifiers, technical network signatures and request timing. A record can contain a book-search term together with its source IP address; having no Flick account does not make these records anonymous. They support operation, troubleshooting, performance and security. They do not give Flick access to your iPhone’s GPS location. Catalogue and cover providers may also process the requests they receive under their own privacy arrangements.</p>
+<h2>4. Goodreads and imports</h2>
+<p>Goodreads sync is optional. If you connect a public Goodreads profile, Flick stores its public identifier and sync information locally, and requests that profile’s RSS feeds directly from Goodreads. Goodreads receives the profile identifier, requested feed information and normal network information. Flick does not ask for your Goodreads password or sign into Goodreads for you.</p>
+<p>Flick reads the book titles, authors, identifiers, shelves, ratings and dates provided by those feeds and uses them to import or update books locally. The connection can check for changes while Flick is open and when iOS allows background work. It does not send your Flick rankings or edits back to Goodreads.</p>
+<p>A Goodreads CSV file you select is read on-device. Import from Notes reads only text you explicitly paste; it does not access your Notes library. To match books, extracted titles, authors and ISBNs can be sent through the online lookup services described above. Pasted text is interpreted as book information, so paste a book list rather than private notes. The full CSV file is not uploaded as a reading profile.</p>
+<h2>5. On-device AI reminders</h2>
+<p>Where supported and available, Flick uses Apple’s on-device models to create short book reminders and overviews from public titles, authors, descriptions and genre labels. That reminder feature does not send prompts or generated reminders to a cloud AI service, and it does not give the model your private notes, rankings or Goodreads profile.</p>
+<p>Generated reminders may be saved in a disposable local cache. When the model is unavailable, Flick can show catalogue text instead. Fetching the catalogue description can still require an online book lookup.</p>
+<h2>6. Camera, profile photos and QR codes</h2>
+<p>Camera access is optional and is used to scan book ISBN barcodes. Flick does not save or upload camera frames for this feature. A validated ISBN can be sent for an online book lookup. Typed search remains available without camera access.</p>
+<p>The native photo picker gives Flick the profile image you select. Flick stores that image locally and does not upload it as part of your profile. You can manage camera permission in iOS Settings.</p>
+<p>Flick can also use the camera to scan a profile QR code. It reads the code on your phone and sends the profile ID to our service to check whether the profile is available. Camera frames stay on your device. Flick does not access your address book.</p>
+<p>Your profile link and QR code contain your account ID. The share card shows your username. You can copy the link, save the card to Photos with your permission or send it through an app you choose. People can keep copies even after you turn off sharing, change your username or delete your account.</p>
+<h2>7. Exports, backups and deletion</h2>
+<h3 id="delete-account">Deleting a Flick account</h3>
+<p>Go to <strong>Profile → Settings → Account → Delete account</strong> and confirm with Apple. If you haven’t chosen a username yet, open the three-dot <strong>Account options</strong> menu in Account. Flick requests revocation of its Apple sign-in access before deleting your account. Successful deletion removes your account, profile, updates, follows, blocks and associated reports from the active service.</p>
+<p><strong>Your local library stays on your phone.</strong> Manage your exports, backups and any cards you’ve shared separately. If you can’t complete deletion, <a href="support.html#account-help">contact Flick support</a>. Never send your password, verification code or full reading backup.</p>
+<h3>Managing local data and backups</h3>
+<p>Export my Flick data saves a file to a location you choose using Apple’s Files interface. It can contain your reading library, private notes and reviews, profile details, prediction history and Goodreads connection information. New exports exclude your profile photo. Keep exports private: choosing iCloud Drive or another storage provider places the file with that provider.</p>
+<p>Import my Flick data reads a backup you select and asks before replacing saved data. Recovery copies may contain earlier data until replaced. Flick does not upload exports or restored reading profiles to a Flick account.</p>
+<p>You can edit or remove saved items in Flick and disconnect Goodreads in Settings. Disconnecting stops future feed checks; it does not delete books already imported or change anything in Goodreads. Back up your books before using <strong>Delete App</strong> to remove your local library. Offloading preserves app data. Neither action deletes an online account. Separately manage exported files and any Apple or other provider backups. Without a backup, Flick cannot recover a deleted local library.</p>
+<h2>8. Support and diagnostics</h2>
+<p>If you email us, we receive your sender name when supplied, email address, message and anything you choose to attach. Book-report tools prepare a message and may attach book or import diagnostic details for you to review and send. Flick does not email reports automatically. Leave out private notes and full reading backups.</p>
+<p>We use support correspondence to respond to requests and investigate problems. Apple may make crash and beta-testing reports available according to your device and TestFlight settings. Flick does not include an advertising SDK or a separate third-party analytics SDK. Infrastructure providers may retain technical records for reliability, security and abuse prevention. Account requests can include your account ID in the requested address.</p>
+<h2>9. Retention, providers and your choices</h2>
+<p>We keep your profile and shared updates while your account exists unless the records are removed earlier. When an update is withdrawn, we clear the book details and keep a removal record to prevent a delayed request from posting it again. The record can include account and update IDs, the action type and its time.</p>
+<p>We keep follow and block records until the connection or block is removed or either account is deleted. Reports are removed from the active service when either account is deleted. Separate support emails, technical logs and provider backups can outlast account deletion.</p>
+<p>Local reading data stays with the app until it is changed, replaced or removed; recovery copies and backups can retain earlier versions. Public catalogue records can be kept for reuse. Support messages are kept as needed to handle the request and follow-up, maintain necessary records and meet legal obligations. Technical records and provider backups follow the relevant provider’s retention arrangements; cache freshness is not a promise of deletion after a fixed number of days.</p>
+<p>We use information to provide the features you request, answer support questions, and keep Flick reliable and secure. We do not sell your personal information or use it for targeted advertising. Services involved in sign-in, lookups, hosting, email or storage may process information outside your country under their own applicable terms and safeguards.</p>
+<p>Depending on where you live, you may have rights to access, correct, delete, restrict or object to processing of personal information, and to complain to your data-protection authority. Contact us about information we hold. We cannot remotely access your device-only library, so managing that data normally happens on your iPhone or in your backups.</p>
+<p>For information about provider handling, see <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://archive.org/about/terms.php">Internet Archive / Open Library</a>, <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia / Wikidata</a>, <a href="https://www.goodreads.com/about/privacy">Goodreads</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
+<h2>10. This website and policy changes</h2>
+<p>These pages are hosted on GitHub Pages. They do not add analytics scripts, advertising, forms or cookies. GitHub may process visitor IP addresses and technical request information to deliver and secure the website.</p>
+<p>We will update this policy when Flick’s behaviour changes and show the revised date above. Visit the <a href="support.html">Support page</a> for help, or email <a href="mailto:flickreads@gmail.com">flickreads@gmail.com</a> with a privacy question.</p>
+</main>
+  <footer><div class="wrap">Flick · <a href="mailto:flickreads@gmail.com">flickreads@gmail.com</a></div></footer>
+</body>
+</html>
